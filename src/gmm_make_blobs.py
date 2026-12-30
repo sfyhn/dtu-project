@@ -1,7 +1,6 @@
 """
 Select K for GMM clustering using synthetic data.
 
-Input:  data/ENB2012_data.csv
 Output: output/gmm/gmm_cv_loglik_synthetic.png
 
 Usage:  uv run src/gmm_make_blobs.py
