@@ -7,3 +7,6 @@
 __pycache__/
 data/
 output/
+
+# Test file
+src/gmm_make_blobs.py
