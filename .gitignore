@@ -2,9 +2,9 @@
 .DS_Store
 
 # Project files
+__pycache__/
 .python-version
 .venv/
-__pycache__/
 data/
 output/
 
