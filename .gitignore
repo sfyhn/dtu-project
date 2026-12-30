@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Project files
+.python-version
+.venv/
+__pycache__/
+data/
+output/
